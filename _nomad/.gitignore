@@ -1,0 +1,6 @@
+dist/
+.wrangler/
+node_modules/
+screens/
+.dev.vars*
+.env*
