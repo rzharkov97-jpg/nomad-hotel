@@ -22,7 +22,7 @@ try {
       }
       if(u.hostname==='fonts.googleapis.com'||u.hostname==='fonts.gstatic.com')return route.continue();
       if(u.hostname==='maps.google.com')return route.fulfill({body:'',contentType:'text/html'});
-      if(u.href===app) return route.fulfill({body:'Preview',contentType:'text/plain'});
+      if(u.hostname===new URL(app).hostname) return route.fulfill({body:'Preview',contentType:'text/plain'});
       bad.push(u.hostname);
       return route.abort();
     });
